@@ -1,4 +1,4 @@
-# How to build the engine
+# Instructions to build the engine from the source code
 
 * ### Requirements
     * Windows (currently the project is made to work only on Windows)
