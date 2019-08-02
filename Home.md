@@ -1,7 +1,6 @@
 # Welcome to the ScrapEngine wiki!
 
 ### Content:
-* How to build the engine
-* Engine main game-loop description
-* Tasks running in background
-
+* [How to build the engine](https://github.com/ScrappyCocco/ScrapEngine/wiki/How-to-build-the-engine)
+* [Engine main game-loop description](https://github.com/ScrappyCocco/ScrapEngine/wiki/Engine-main-game-loop-description)
+* [Tasks running in background](https://github.com/ScrappyCocco/ScrapEngine/wiki/Tasks-running-in-background)
