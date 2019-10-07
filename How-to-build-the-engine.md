@@ -40,7 +40,10 @@ For **every** submodule listed down there you have to follow these steps:
 
 * ### Building and running the engine
 
-**First:** go to `external\assimp\include\assimp` and copy `config.h.in` to another file `config.h` (notice the .h and no longer .in)
+**First:** go to `external\assimp\include\assimp` and copy `config.h.in` to another file `config.h` (notice the .h and no longer .in). If the compilation fails again, comment line 977:
+```cpp
+//#cmakedefine ASSIMP_DOUBLE_PRECISION 1
+```
 
 
 Once you built all the submodules described in the point above, open **ScrapEngine.sln** and run it.
