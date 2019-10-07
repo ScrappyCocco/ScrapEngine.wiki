@@ -34,7 +34,7 @@ For **every** submodule listed down there you have to follow these steps:
 **Submodules to build:** (you can find all of them in external/)
 1. assimp;
 1. enkits;
-1. glfw (this is the only one that can give you some problems, you need to define `_GLFW_WIN32` in cmake, you can use cmake-gui to do it easily. For more information see [building glfw manually](https://www.glfw.org/docs/latest/compile.html#compile_manual));
+1. glfw (this is the only one that can give you some problems, you need to define `_GLFW_WIN32` in cmake (as bool 'true'), you can use cmake-gui to do it easily. For more information see [building glfw manually](https://www.glfw.org/docs/latest/compile.html#compile_manual));
 1. openal-soft (if the compilation fails, check that the every generated project use Windows SDK <= 10.0.17134.0);
 1. reactphysics.
 
