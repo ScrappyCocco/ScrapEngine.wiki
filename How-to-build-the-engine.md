@@ -39,6 +39,10 @@ For **every** submodule listed down there you have to follow these steps:
 1. reactphysics.
 
 * ### Building and running the engine
+
+**First:** go to `external\assimp\include\assimp` and copy `config.h.in` to another file `config.h` (notice the .h and no longer .in)
+
+
 Once you built all the submodules described in the point above, open **ScrapEngine.sln** and run it.
 
 It should automatically find all the necessary external files if you did everything correctly, and should start the example game.
