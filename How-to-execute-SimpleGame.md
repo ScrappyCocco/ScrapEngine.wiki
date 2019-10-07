@@ -1,4 +1,5 @@
-# Instructions to execute SimpleGame once built the engine
+# Instructions to execute SimpleGame
+## You must have built the engine
 
 Once you built the engine, you would like to try or edit SimpleGame. The problem is that SimpleGame can't be executed before doing a couple of things. Read all of them here.
 
