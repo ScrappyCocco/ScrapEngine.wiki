@@ -2,7 +2,7 @@
 
 * ### Requirements
     * Windows (currently the project is made to work only on Windows)
-    * Visual Studio 2017
+    * Visual Studio >= 2017
     * Cmake (at least 3.10.x)
     * git
 
@@ -35,7 +35,7 @@ For **every** submodule listed down there you have to follow these steps:
 1. assimp;
 1. enkits;
 1. glfw (this is the only one that can give you some problems, you need to define `_GLFW_WIN32` in cmake, you can use cmake-gui to do it easily. For more information see [building glfw manually](https://www.glfw.org/docs/latest/compile.html#compile_manual));
-1. openal-soft;
+1. openal-soft (if the compilation fails, check that the every generated project use Windows SDK <= 10.0.17134.0);
 1. reactphysics.
 
 * ### Building and running the engine
