@@ -47,5 +47,7 @@ Once you built all the submodules described in the point above, open **ScrapEngi
 
 It should automatically find all the necessary external files if you did everything correctly, and should start the example game.
 
+If you need help to run the example game, see [How to execute SimpleGame](https://github.com/ScrappyCocco/ScrapEngine/wiki/How-to-execute-SimpleGame).
+
 * ### Something in the build doesn't work
 If you find something wrong or are not able to build the project, please contact me opening an [issue](https://github.com/ScrappyCocco/ScrapEngine/issues).
