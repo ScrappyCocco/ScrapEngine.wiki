@@ -36,8 +36,8 @@ Once you're done creating the engine and the objects, you can start the game wit
 ```cpp
 scrap_engine_manager_obj->start_game_loop();
 ```
-This will start the game render, starting the execution of the [engine loop](https://github.com/ScrappyCocco/ScrapEngine/wiki/Engine-main-game-loop-description).
+This will start the game render, starting the execution of the engine loop ["see article"](https://github.com/ScrappyCocco/ScrapEngine/wiki/Engine-main-game-loop-description).
 
 ### I want to know more
 
-For more about creating objects and engine calls see [basic engine usage](https://github.com/ScrappyCocco/ScrapEngine/wiki/Basic-engine-usage-(objects-&-calls)).
+For more about creating objects and engine calls see ["basic engine usage"](https://github.com/ScrappyCocco/ScrapEngine/wiki/Basic-engine-usage-(objects-&-calls)).
