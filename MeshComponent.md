@@ -15,4 +15,7 @@ You can choose to:
 * Set a mesh **as static**: it can't be moved but it saves a bit of resources skipping few updates inside the engine.
 * Set a mesh **as visible/hidden**: you can change the mesh visibility, for example to hide it when you don't need it.
 
-## Mesh Memory
+## Mesh & Textures Memory
+It is worth mentioning how the mesh are keep in memory: right now when you load a model and its textures, it will search a pool of objects, to see if they have already been loaded. **If no**, the engine will load stuff from the local drive, **if yes** it will take the data from the pool. This is useful because it saves a lot of memory and time skipping unnecessary loads.
+
+For example: if you need to load an house at run-time, this will take a bit and the game might even freeze for a bit. If the house have already been loaded (maybe before starting the game) spawning more houses will take a really little amount of time.
