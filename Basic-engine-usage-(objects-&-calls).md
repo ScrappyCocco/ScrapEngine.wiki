@@ -22,5 +22,5 @@ As described in the previous article, there are few things to keep in mind, let'
 **This is very important** and valid for every kind of component. Deleting a component with a delete call will probably lead to errors immediately or in the future.
 
 ## I want to know more
-To know more, you can give a look at [basic components](https://github.com/ScrappyCocco/ScrapEngine/wiki/Basic-components).
+To know more, you can give a look at ["basic components"](https://github.com/ScrappyCocco/ScrapEngine/wiki/Basic-components).
 
