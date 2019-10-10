@@ -5,6 +5,10 @@
     * Visual Studio >= 2017
     * Cmake (at least 3.10.x)
     * git
+    * a GPU with vulkan support
+
+* ### Notes for Visual Studio > 2017
+If you are using Visual Studio > 2017 (2019 for example) note that the project might generate errors compilings with the tools v142. This project is made to compile on v141.
 
 * ### Cloning and downloading the repository
 The best way to clone and download the repository is to execute this command that download also submodules:
