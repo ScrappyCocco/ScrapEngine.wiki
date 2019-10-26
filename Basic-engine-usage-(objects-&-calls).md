@@ -7,7 +7,7 @@ This page assumes that you have already read ["basic engine initialization"](htt
 The main abstract GameObject is the class `SGameObject`. Every SGameObject can use three events:
 * `game_start()` it's executed before the engine start to run the GameLoop. (Executed on every SGameObject **registered**) 
 * `game_update(float time)` it's executed every frame, allowing to do game updates about position or everything you need. (Executed on every SGameObject **registered** with `should_update == true`). **Remember** that doing heavy stuff on the update method can reduce the framerate.
-* `on_gui()` -> it's used to draw gui element with imgui instructions. See SimpleGame MainMenu for examples.
+* `on_gui()` it's used to draw gui element with imgui instructions. See SimpleGame MainMenu for examples.
 
 But there are other events you can use as you prefer, there are:
 `spawn()`, `respawn()`, `die()` and `kill()`. By default these methods do nothing, but you can decide to use them, for example: SimpleGame player class (Ball) use `respawn()` to respawn the player on the checkpoint if the player fell the platform.
