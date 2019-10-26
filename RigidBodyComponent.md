@@ -7,7 +7,7 @@ The RigidBodyComponent it's basically a collider object placed in the world. The
 ## Types
 The RigidBody can also be of three types:
 * **static_rigidbody:** it's a static collider that must be moved manually. Has "infinite mass and zero velocity".
-* **kinematic_rigidbody:** its velocity can be changed manually but its position is computed by the physics engine. Remember that it has "infinite mass.
+* **kinematic_rigidbody:** its velocity can be changed manually but its position is computed by the physics engine. Remember that it has "infinite mass".
 * **dynamic_rigidbody:** has non-zero mass, non-zero velocity determined by forces and its position is determined by the physics engine.
 
 ## Change the material
