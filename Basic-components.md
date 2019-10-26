@@ -8,7 +8,7 @@ As said before, a Component it's a kind of object that's possessed by a GameObje
 
 First, you must create a Component calling a method of the ComponentsManager, then, you can add it to a GameObject calling `add_component(...)`. Usually is better if is the GameObject that build and keep the Component pointer, so it can destroy it when no longer needed.
 
-**Remember** that a Component must be deleted by the ComponentsManager calling the right method. For an example, see how SimpleGame delete the Creates.
+**Remember** that a Component must be deleted by the ComponentsManager calling the right method. For an example, see how SimpleGame delete the Crates.
 
 ## List of principal Components
 * Audio
