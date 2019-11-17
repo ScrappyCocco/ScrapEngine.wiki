@@ -22,7 +22,7 @@ A gui command buffer is necessary to register the gui draw commands.
 
 The gui draw command couldn't be added to the main command buffer because there is a sync problem between the main loop that run _**on_gui()**_ and the thread that re-build the main command buffer.
 
-To avoid that, the gui has his own command buffer, that is re-built every frame. To avoid wasting too much time, a background task is started at the end of _**draw_frame()**_, allowing it to re-build the gui command buffer while other updates (like SGameObject game_update() or the physics/audio update) execute. Obviosuly, before submitting it during _**draw_frame()**_ the engine make sure the gui background task has ended.
+To avoid that, the gui has his own command buffer, that is re-built every frame. To avoid wasting too much time, a background task is started at the end of _**on_gui()**_, allowing it to re-build the gui command buffer while other updates (as the physics/audio update) execute. Obviosuly, before submitting it during _**draw_frame()**_ the engine make sure the gui background task has ended.
 
 ### Mesh cleanup
 When the user delete a mesh, things are not easy as they might seems.
